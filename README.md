@@ -1,0 +1,16 @@
+### Hi, I'm akinakkus 👋
+
+I build language-learning tools, with a focus on **Russian for Turkish speakers** and on one question: *does this test actually measure what it claims to?*
+
+My main project is a mobile app (Expo, React Native, TypeScript, Supabase) with placement tests, unit quizzes and spaced-repetition vocabulary. Its course content is private; the tools I built along the way are open:
+
+| Project | What it does |
+|---|---|
+| [**blind-solver-eval**](https://github.com/akinakkusru-max/blind-solver-eval) | Finds wrong answer keys, ambiguous items and give-away options in multiple-choice tests, using blind LLM solvers and rule-based bots. Free CSV check with one command. |
+| [**russian-word-mcp**](https://github.com/akinakkusru-max/russian-word-mcp) | MCP server that gives AI assistants reliable Russian word stress, inflection tables and dictionary lookup. Lists homographs instead of guessing. |
+
+**Interested in:** education technology · LLM evaluation · Russian language data · offline-first mobile apps
+
+---
+
+🇹🇷 Türk öğrencilere Rusça öğreten bir mobil uygulama geliştiriyorum. Bu sırada yazdığım ölçme ve dil araçlarını açık kaynak olarak paylaşıyorum.
