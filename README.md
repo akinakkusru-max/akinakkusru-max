@@ -8,6 +8,7 @@ My main project is a mobile app (Expo, React Native, TypeScript, Supabase) with 
 |---|---|
 | [**blind-solver-eval**](https://github.com/akinakkusru-max/blind-solver-eval) | Finds wrong answer keys, ambiguous items and give-away options in multiple-choice tests, using blind LLM solvers and rule-based bots. Free CSV check with one command. |
 | [**russian-word-mcp**](https://github.com/akinakkusru-max/russian-word-mcp) | MCP server that gives AI assistants reliable Russian word stress, inflection tables and dictionary lookup. Lists homographs instead of guessing. |
+| [**ru-flashcards**](https://github.com/akinakkusru-max/ru-flashcards) | Russian flashcards in the terminal for Turkish speakers: both directions, forgiving answers, Leitner boxes so known words come back less often. |
 
 **Interested in:** education technology · LLM evaluation · Russian language data · offline-first mobile apps
 
