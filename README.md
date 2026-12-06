@@ -7,8 +7,10 @@ My main project is a mobile app (Expo, React Native, TypeScript, Supabase) with 
 | Project | What it does |
 |---|---|
 | [**blind-solver-eval**](https://github.com/akinakkusru-max/blind-solver-eval) | Finds wrong answer keys, ambiguous items and give-away options in multiple-choice tests, using blind LLM solvers and rule-based bots. Free CSV check with one command. |
-| [**russian-word-mcp**](https://github.com/akinakkusru-max/russian-word-mcp) | MCP server that gives AI assistants reliable Russian word stress, inflection tables and dictionary lookup. Lists homographs instead of guessing. |
-| [**ru-flashcards**](https://github.com/akinakkusru-max/ru-flashcards) | Russian flashcards in the terminal for Turkish speakers: both directions, forgiving answers, Leitner boxes so known words come back less often. |
+| [**russian-word-mcp**](https://github.com/akinakkusru-max/russian-word-mcp) [![npm](https://img.shields.io/npm/v/russian-word-mcp)](https://www.npmjs.com/package/russian-word-mcp) | MCP server that gives AI assistants reliable Russian word stress, inflection tables and dictionary lookup. Lists homographs instead of guessing. `npx russian-word-mcp` |
+| [**ru-flashcards**](https://github.com/akinakkusru-max/ru-flashcards) [![npm](https://img.shields.io/npm/v/ru-flashcards)](https://www.npmjs.com/package/ru-flashcards) | Russian flashcards in the terminal for Turkish speakers: A1 and A2 decks, both directions, forgiving answers, Leitner boxes so known words come back less often. `npx ru-flashcards` |
+
+**Contributions:** [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) (the FSRS spaced-repetition library): [fixed a docs build error message](https://github.com/open-spaced-repetition/ts-fsrs/pull/645) (merged) · [React Native / Expo guide](https://github.com/open-spaced-repetition/ts-fsrs/pull/644), tested on Hermes (in review).
 
 **Interested in:** education technology · LLM evaluation · Russian language data · offline-first mobile apps
 
